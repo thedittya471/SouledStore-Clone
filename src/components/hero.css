@@ -1,0 +1,40 @@
+.hero{
+    margin-top: 5.25rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    padding: 0 6%;
+    box-sizing: border-box;
+}
+
+.hero-img{
+    width: 100%;
+    position: relative;
+}
+
+.hero-img img{
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.hero-overlay{
+    position: absolute;
+    inset: 0;
+    display: flex;
+}
+
+.hero-link{
+    flex: 1;
+    display: block;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+@media (max-width: 768px) {
+    .hero{
+        padding-left: 0;
+        padding-right: 0;
+    }
+}
