@@ -1,0 +1,25 @@
+.men-hero-collection{
+    margin-top: 5.25rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    padding: 0 6%;
+    box-sizing: border-box;
+}
+
+.men-hero-collection-content{
+    width: 100%;
+    position: relative;
+}
+
+.men-hero-collection-content h1{
+    text-align: center;
+    margin-bottom: 2.75rem;
+}
+
+.men-hero-collection-content img{
+    width: 100%;
+    height: auto;
+    display: block;
+}

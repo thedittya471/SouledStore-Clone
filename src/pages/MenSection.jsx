@@ -1,10 +1,12 @@
 import React from 'react'
+import MenHero from '../components/MenHero'
+import MenNewCollection from '../components/MenNewCollection'
 
 const MenSection = () => {
   return (
-    <div style={{ padding: '2rem', textAlign: 'center', marginTop: '5.25rem'}}>
-      <h1>Men Section</h1>
-      <p>This is the men section page.</p>
+    <div>
+      <MenHero />
+      <MenNewCollection />  
     </div>
   )
 }

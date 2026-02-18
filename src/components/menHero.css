@@ -1,0 +1,22 @@
+.main-hero{
+    margin-top: 5.25rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    padding: 0 6%;
+    box-sizing: border-box;
+    margin-bottom: 1.5rem;
+}
+
+.main-hero-content{
+    width: 100%;
+    position: relative;
+}
+
+.main-hero img{
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
